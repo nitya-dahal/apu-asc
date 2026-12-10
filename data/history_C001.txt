@@ -1,0 +1,44 @@
+========================================
+       APU-ASC SERVICE HISTORY          
+========================================
+Customer  : John Doe
+ID        : C001
+========================================
+
+--- APPOINTMENTS ---
+ID      : A001
+Service : Normal Service
+Date    : 2026-05-25 at 10:00 AM
+Status  : Completed
+----------------------------------------
+ID      : A1002
+Service : Normal Service
+Date    : 2026-05-26 at 00:00
+Status  : Assigned
+----------------------------------------
+ID      : A001
+Service : Normal Service
+Date    : 2026-05-25 at 10:00 AM
+Status  : Paid
+----------------------------------------
+ID      : A003
+Service : Normal Service
+Date    : 2026-05-27 at 11:30 AM
+Status  : Assigned
+----------------------------------------
+
+--- PAYMENTS ---
+Payment ID    : PAY5002
+Appointment ID: A1002
+Amount        : RM500.00
+Date          : 2026-05-26
+----------------------------------------
+Payment ID    : PAY5001
+Appointment ID: A001
+Amount        : RM500.00
+Date          : 2026-05-25
+----------------------------------------
+
+Total Spent   : RM1000.00
+
+========================================

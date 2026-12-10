@@ -1,0 +1,4 @@
+CM001|A001|C001|Technician|T001|Good service and friendly explanation.
+CM002|A001|C001|Counter Staff|CS001|Great Repairs and very prompt processing.
+CM003|A002|C002|Counter Staff|CS001|Woowwwwww amazing communication speed!CMT004|A1003|C002|Counter Staff|CS003|Great Work!|5
+CMT004|A1003|C002|Counter Staff|CS003|Great Work!|5

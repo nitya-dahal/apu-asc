@@ -1,0 +1,4 @@
+F001|A001|T001|Vehicle serviced successfully.
+F002|A1003|T001|Major Car wreck
+F003|A001|T001|Spark plugs replaced and oil system flushed thoroughly.
+F004|A002|T002|Brake rotors completely replaced; safe for long distance travel.F005|A1004|T002|Swift!

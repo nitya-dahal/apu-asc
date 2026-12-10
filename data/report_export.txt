@@ -1,0 +1,25 @@
+========================================
+         APU-ASC MANAGEMENT REPORT      
+========================================
+
+--- STAFF SUMMARY ---
+Managers      : 3
+Counter Staff : 3
+Technicians   : 2
+Customers     : 2
+
+--- APPOINTMENT SUMMARY ---
+Total         : 3
+Completed     : 2
+Pending       : 1
+Normal Service: 2
+Major Service : 1
+
+--- PAYMENT SUMMARY ---
+Total Payments: 3
+Total Revenue : RM1300.00
+
+--- FEEDBACK & COMMENTS ---
+Feedbacks     : 1
+Comments      : 2
+========================================

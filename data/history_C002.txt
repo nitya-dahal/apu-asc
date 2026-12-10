@@ -1,0 +1,29 @@
+========================================
+       APU-ASC SERVICE HISTORY          
+========================================
+Customer  : Mary Jane
+ID        : C002
+========================================
+
+--- APPOINTMENTS ---
+ID      : A1003
+Service : Major Service
+Date    : 2026-05-27 at 13:00
+Status  : Completed
+----------------------------------------
+ID      : A1004
+Service : Normal Service
+Date    : 2026-05-27 at 12:00
+Status  : Assigned
+----------------------------------------
+
+--- PAYMENTS ---
+Payment ID    : PAY5003
+Appointment ID: A1003
+Amount        : RM700.00
+Date          : 2026-05-27
+----------------------------------------
+
+Total Spent   : RM700.00
+
+========================================

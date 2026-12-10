@@ -1,0 +1,7 @@
+M001|Ali Hassan|ali_mgr|pass123|Manager|Operations|false
+CS001|Nadia|nadia_cs|pass1234|Counter Staff|0112223333|false
+CS002|Siti Rahim|siti_cs|pass123|Counter Staff|0123456789|false
+T001|Ravi|ravi_tech|pass123|Technician|Engine Service|false
+T002|Alex Wong|alex_tech|pass123|Technician|Brake Specialist|false
+C001|John Doe|john_customer|Pass1234|Customer|WXY1234|false
+C002|Sarah Connor|sarah_c|Pass5678|Customer|BBA9999|false
